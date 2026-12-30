@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Cantina Siebeneichler | Bolos e salgados em Erechim</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--forno:#2a1a10;--kraft:#c49a64;--kraft2:#e6cfa8;--cha:#fffaf0;--pes:#f0a35e;--choc:#5a2c1a;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 "Schibsted Grotesk",system-ui,sans-serif;background:var(--cha);color:var(--forno);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Caprasimo,serif;font-weight:400;line-height:1.08}
+section{padding:72px var(--m)}
+.w{max-width:1100px;margin:0 auto}
+.btn{display:inline-block;background:var(--pes);color:var(--forno);font-weight:800;padding:15px 24px;border-radius:6px;text-decoration:none;border:2px solid var(--forno)}
+.btn.alt{background:transparent;color:var(--cha);border-color:var(--cha)}
+.bar{position:sticky;top:0;z-index:5;background:var(--forno);color:var(--cha);display:flex;justify-content:space-between;align-items:center;padding:10px var(--m);font-family:Caprasimo;font-size:18px}
+.bar a{font:800 14px "Schibsted Grotesk";background:var(--pes);color:var(--forno);padding:9px 14px;border-radius:6px;text-decoration:none}
+.topo{background:var(--forno);color:var(--cha);padding:0}
+.topo .foto{aspect-ratio:1/1;max-height:640px;width:100%;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .t{padding:40px var(--m) 64px;max-width:1100px;margin:0 auto}
+.topo .ey{color:var(--pes);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+.topo h1{font-size:clamp(40px,11vw,84px);margin:14px 0 18px}
+.topo p{font-size:19px;max-width:34ch;margin-bottom:28px;color:var(--kraft2)}
+.topo .bt{display:flex;gap:12px;flex-wrap:wrap}
+.nota{background:var(--kraft);padding:34px var(--m);text-align:center}
+.nota b{font:400 64px Caprasimo;display:block;line-height:1}
+.nota span{font-weight:600}
+h2{font-size:clamp(32px,8vw,56px);margin-bottom:14px}
+.sub{max-width:46ch;margin-bottom:40px;opacity:.85}
+.vit{display:grid;gap:56px}
+.item{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+.item .pic{aspect-ratio:4/5;overflow:hidden;border-radius:4px;background:var(--kraft2)}
+.item .pic img{width:100%;height:100%;object-fit:cover}
+.item .n{font:400 40px Caprasimo;color:var(--choc)}
+.item h3{font-size:34px;margin:4px 0 10px}
+.item p{margin-bottom:18px}
+.frase{background:var(--choc);color:var(--cha);text-align:center;padding:96px var(--m)}
+.frase p{font:400 clamp(30px,8vw,60px)/1.15 Caprasimo;max-width:18ch;margin:0 auto}
+.oc{display:grid;gap:16px}
+.oc div{border:2px solid var(--forno);padding:28px 22px;border-radius:4px;background:var(--kraft2)}
+.oc h3{font-size:28px;margin-bottom:8px}
+.casa{background:var(--kraft2)}
+.casa .pic{aspect-ratio:4/3;overflow:hidden;border-radius:4px;margin:24px 0}
+.casa .pic img{width:100%;height:100%;object-fit:cover}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:1;overflow:hidden;border-radius:4px}
+.g img{width:100%;height:100%;object-fit:cover}
+.deps{background:var(--forno);color:var(--cha)}
+.dep{border-top:2px solid var(--pes);padding:28px 0}
+.dep .st{color:var(--pes);font-size:22px;letter-spacing:3px}
+.dep blockquote{font-size:21px;margin:10px 0 12px}
+.dep figcaption{color:var(--kraft2);font-weight:600}
+.ped fieldset{border:2px solid var(--forno);padding:20px;margin:20px 0;border-radius:4px;display:grid;gap:10px}
+.ped legend{font:400 24px Caprasimo;padding:0 8px}
+.ped label{display:block}
+.ped fieldset label{padding:12px 14px;border:2px solid var(--kraft);border-radius:4px;background:#fff}
+.ped label:has(input[type=checkbox]:checked){background:var(--pes);border-color:var(--forno);font-weight:800}
+.ped label:has(:focus-visible){outline:3px solid var(--forno);outline-offset:2px}
+.ped input[type=text]{width:100%;padding:13px;border:2px solid var(--forno);border-radius:4px;font:inherit;margin:8px 0 16px;background:#fff}
+.ped [data-msg]{background:var(--kraft2);padding:14px;border-radius:4px;margin-bottom:18px}
+.duv{background:var(--kraft2)}
+details{border-bottom:2px solid var(--forno);padding:18px 0}
+summary{font-weight:800;font-size:19px;cursor:pointer}
+details p{margin-top:10px}
+.hor{background:var(--forno);color:var(--cha)}
+.hor h2{color:var(--cha)}
+.hor table{border-collapse:collapse;width:100%;max-width:460px;margin:22px 0}
+.hor td{padding:10px 0;border-bottom:1px solid #5b4330}
+.hor td:last-child{text-align:right;color:var(--pes);font-weight:800}
+footer{background:var(--forno);color:var(--kraft2);padding:0 var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:12px;right:12px;bottom:12px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:800px){.item{grid-template-columns:1fr 1fr;align-items:center;gap:40px}.item:nth-child(even) .pic{order:2}.oc{grid-template-columns:repeat(3,1fr)}.gal{grid-template-columns:repeat(5,1fr)}.topo{display:grid;grid-template-columns:1.1fr 1fr}.topo .foto{max-height:none;aspect-ratio:auto;min-height:620px;order:2}.topo .t{align-self:center;padding:60px 40px}.deps .dd{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.fixo{display:none}}
+</style></head><body>
+<div class="bar"><span>Cantina Siebeneichler</span><a data-btn data-botao-topo href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site." target="_blank" rel="noopener">WhatsApp</a></div>
+<header class="topo"><div class="foto"><img src="img/pessego.jpg" alt="Bolo de pêssego"></div>
+<div class="t"><span class="ey" data-abre="0">Erechim, RS</span><h1 data-abre="1">Bolo e salgado de quem faz com capricho</h1><p data-abre="2">Para o aniversário, a reunião e o café de domingo. Peça pelo WhatsApp.</p>
+<div class="bt" data-cta-topo data-abre="3"><a data-btn class="btn" href="#pedido">Montar meu pedido</a><a data-btn class="btn alt" href="#vitrine">Ver os bolos e salgados</a></div></div></header>
+<div class="nota"><b>5,0</b><span>nota no Google, com 72 avaliações</span></div>
+<section id="vitrine"><div class="w"><h2>O que sai do forno</h2><p class="sub">Cinco campeões da casa. Toque no que quer e já chama no WhatsApp para saber valores.</p><div class="vit"><article class="item" data-entra="sobe"><div class="pic"><img src="img/pessego.jpg" alt="Bolo de pêssego" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Bolo de pêssego</h3><p>Para a mesa do aniversário e do café de domingo. Chantilly leve, pêssego e crocante por cima.</p><a data-btn class="btn" href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%3A%20Bolo%20de%20p%C3%AAssego.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir bolo de pêssego</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/choc.jpg" alt="Bolo de chocolate" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Bolo de chocolate</h3><p>Para quem não abre mão de chocolate na festa. Cobertura escorrida e chantilly.</p><a data-btn class="btn" href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%3A%20Bolo%20de%20chocolate.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir bolo de chocolate</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/fritos.jpg" alt="Salgados fritos" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Salgados fritos</h3><p>Para encher a mesa da festa ou do lanche da firma. Chegam fresquinhos, como contam os clientes.</p><a data-btn class="btn" href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%3A%20Salgados%20fritos.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir salgados fritos</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/assados.jpg" alt="Salgados assados" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Salgados assados</h3><p>Para quem quer salgado de forno em quantidade, na medida do evento.</p><a data-btn class="btn" href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%3A%20Salgados%20assados.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir salgados assados</a></div></article><article class="item" data-entra="sobe"><div class="pic"><img src="img/forno.jpg" alt="Assadeira de salgados" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Assadeira de salgados</h3><p>Para o encontro da família e a reunião de turma: assadeira cheia, pronta para servir.</p><a data-btn class="btn" href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site%20e%20quero%20saber%20de%3A%20Salgados%20de%20assadeira.%20Quais%20os%20valores%3F" target="_blank" rel="noopener">Pedir assadeira de salgados</a></div></article></div></div></section>
+<section class="frase"><p data-palavras>Tudo fresquinho, feito para dividir à mesa.</p></section>
+<section><div class="w"><h2>Para qual ocasião?</h2><p class="sub">Conte a data e quantas pessoas, a gente indica o que combina.</p><div class="oc"><div><h3>Aniversário</h3><p>Bolo para o parabéns e salgado para quem chegar com fome.</p></div><div><h3>Reunião e lanche</h3><p>Salgados em quantidade para a equipe, a turma ou a família toda.</p></div><div><h3>Café em casa</h3><p>Um bolo para a mesa do fim de tarde e do domingo.</p></div></div></div></section>
+<section class="casa"><div class="w"><h2>A cantina fica no Fátima</h2><p>R. Heraclides Franco, bairro Fátima, Erechim. Atendimento de segunda a sábado, das 8h às 18h30.</p><div class="pic" data-entra="foto"><img src="img/casa.jpg" alt="Frente da Cantina Siebeneichler"></div><a data-btn class="btn" href="https://maps.google.com/?cid=17757637301332743728" target="_blank" rel="noopener">Abrir no mapa</a></div></section>
+<section><div class="w"><h2>De perto</h2><p class="sub">Detalhes do que sai da cozinha.</p><div class="gal"><div class="g"><img src="img/pessego-d.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/choc-d.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/fritos-d.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/assados-d.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/forno-d.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/pessego-e.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/choc-e.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/fritos-e.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/assados-e.jpg" alt="" loading="lazy"></div><div class="g"><img src="img/forno-e.jpg" alt="" loading="lazy"></div></div></div></section>
+<section class="deps"><div class="w"><h2>Quem já provou</h2><p class="sub">Avaliações de 5 estrelas no Google.</p><div class="dd"><figure class="dep"><div class="st">★★★★★</div><blockquote>Tudo perfeito, atendimento excelente, os salgados e o bolo mt bons, deliciosos, tudo fresquinho 🙏🏻</blockquote><figcaption>Leticia C. · no Google</figcaption></figure><figure class="dep"><div class="st">★★★★★</div><blockquote>Excelente atendimento,e produtos de muita qualidade e sabor</blockquote><figcaption>Lucas G. · no Google</figcaption></figure><figure class="dep"><div class="st">★★★★★</div><blockquote>Doces e salgados muito bom.<br>Bolo de bombom com morango maravilhoso.<br>Super recomendo.</blockquote><figcaption>Maria A. · no Google</figcaption></figure><figure class="dep"><div class="st">★★★★★</div><blockquote>Super recomendo, comprei novamente agnoline, a massa é fininha, não fica duro como os do supermercado, cozimento super rápido.<br>A massa e o recheio super saboroso.</blockquote><figcaption>Carina M. · no Google</figcaption></figure></div></div></section>
+<section class="ped" id="pedido"><div class="w"><h2>Monte seu pedido</h2><p class="sub">Marque o que quer e a mensagem sai pronta no WhatsApp.</p>
+<form data-pedido="5554991294798" data-oi="Oi, Cantina Siebeneichler! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Quais os valores?"><fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="bolo de pêssego" checked>bolo de pêssego</label><label><input type="checkbox" value="bolo de chocolate">bolo de chocolate</label><label><input type="checkbox" value="salgados fritos">salgados fritos</label><label><input type="checkbox" value="salgados assados">salgados assados</label><label><input type="checkbox" value="salgados de assadeira">salgados de assadeira</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Cantina Siebeneichler! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5554991294798" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><h2>Dúvidas</h2><p class="sub"></p>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site e envie pelo WhatsApp, ou chame direto no (54) 99129-4798.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>Segunda a sábado, das 8h às 18h30. Domingo fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Sim: R. Heraclides Franco, bairro Fátima, Erechim.</p></details></div></section>
+<section class="hor" id="horario"><div class="w"><h2>Horário e endereço</h2><table><tr><td>Segunda a sexta</td><td>8h às 18h30</td></tr><tr><td>Sábado</td><td>8h às 18h30</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table><p>R. Heraclides Franco, Fátima, Erechim - RS<br>WhatsApp (54) 99129-4798</p><br><a data-btn class="btn" href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer><div class="w">Cantina Siebeneichler · Erechim, RS</div></footer>
+<a data-btn class="btn fixo" href="https://wa.me/5554991294798?text=Oi%2C%20Cantina%20Siebeneichler%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Pedir pelo WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
